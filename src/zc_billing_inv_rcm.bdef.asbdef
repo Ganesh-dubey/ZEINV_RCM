@@ -1,0 +1,16 @@
+projection;
+strict ( 2 );
+
+define behavior for ZC_BILLING_INV_RCM alias RCMInvoice
+{
+  use action JSON;
+  use action CreateIRN;
+  use action ClaimIRN;
+  use action DispatchIRN;
+  use action RecoverIRN;
+  use action ResetPrepError;
+
+  use action CIRN;
+  use action DispatchCancelIRN;
+  use action RecoverCancelIRN;
+}
